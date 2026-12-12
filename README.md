@@ -1,13 +1,28 @@
 # Tablut
 
-The board game Carl Linnaeus wrote down in the Lule Sámi area of Lapland in 1732, as a school app in
-the series **Världens spel**. Swedish text, for åk 4–9. Plain HTML/CSS/JS, no build step, no requests at
-run time, works offline (`sw.js`). Meant for `https://tablut.skolappar.org/`.
+Tablut är brädspelet som Carl von Linné skrev ner i det lulesamiska området 1732. Kungen ska fly till kanten, anfallarna ska fånga honom. Lär dig steg för steg, spela mot Kotten eller en kompis. För åk 4–9, fungerar offline.
 
-The culture text is written carefully and marks what is uncertain (the name, the rules as
-reconstructions, a record made by an outsider). **It has not been reviewed by a Sámi institution**; the
-teacher page says it should be (Ájtte, Sametinget's education unit), and so should the Lule Sámi word
-*gånågis*.
+![Tablut](https://www.skolappar.org/images/e056e0df4c63bc3071c334d509b3d133.png)
+
+**Spela:** https://tablut.skolappar.org · **På Skolappar:** [skolappar.org/app/tablut](https://www.skolappar.org/app/tablut) · öppen källkod (MIT)
+
+## Läroplanen
+
+Tablut är gjord efter svensk läroplan (Lgr22) men är ännu inte kopplad till ett visst centralt innehåll på Skolappar.
+
+## Om Skolappar
+
+Tablut är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Tablut körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
+
+## Kör lokalt
+
+Vanlig HTML, CSS och JavaScript utan byggsteg. Servera mappen med valfri webbserver:
+
+```bash
+python3 -m http.server 8080
+```
+
+Det finns också en `Dockerfile` för att köra appen i en container.
 
 ## Rules as the app plays them
 
@@ -41,3 +56,13 @@ king's free lines to the edge and his distance to it. Snäll: depth 1 with 40 % 
 The texts, rules and structure were written with AI (Claude) when the game was built, from the sources
 on the teacher page, and ship ready in the app. Kotten's play is a plain game-tree search in the
 browser; no AI service is called while a child plays and no child's data leaves the device.
+
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
