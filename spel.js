@@ -234,7 +234,7 @@
       { rubrik: 'Kungen flyr', text: 'Kungen är den stora pjäsen. Försvararna vinner om kungen når kanten. Hjälp kungen ut!',
         st: function () { return mk({ A: [6, 36, 74, 70], D: [58], K: 20, tur: 1 }); }, mal: function (m, st) { return m.sel === st.kung && kant(m.to); },
         fel: 'Flytta kungen ända ut till kanten, längs en fri rad.', bra: 'Kungen kom undan! Därför vaktar anfallarna kanterna.' },
-      { rubrik: 'Fånga kungen', text: 'Du är anfallarna. Kungen står mellan två rutor. Ställ en mörk pjäs på rutan som lyser, så är kungen fångad!',
+      { rubrik: 'Fånga kungen', text: 'Du är anfallarna. En mörk pjäs står redan på ena sidan om kungen. Ställ en till på andra sidan, på rutan som lyser, så är kungen fångad!',
         st: function () { return mk({ A: [22, 60, 3, 77], D: [58], K: 23, tur: 0 }); }, visa: [24], mal: function (m) { return m.to === 24; },
         fel: 'Flytta en mörk pjäs till rutan som lyser.', bra: 'Kungen är fångad! Bredvid tronen behövs tre anfallare runt kungen, och på tronen fyra.' }
     ],

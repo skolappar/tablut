@@ -197,7 +197,7 @@
         '<details class="vuxen"><summary>För dig som är vuxen</summary>' + S.vuxen +
           '<p><a href="larare.html">Lärarsida: regler, Lgr22 och källor</a></p>' +
           '<p><a href="https://www.skolappar.org/app/tablut">Mer om appen på Skolappar</a></p></details>' +
-        '<footer class="fot">Version 3 · uppdaterad 2026-12-10</footer>' +
+        '<footer class="fot">Version 4 · uppdaterad 2026-12-13</footer>' +
       '</section>' +
       '<section id="varld" class="skarm" hidden>' + varldHtml(k) + '</section>' +
       '<section id="val" class="skarm" hidden></section>' +
